@@ -1,0 +1,194 @@
+html {
+    scroll-behavior: smooth; 
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f9fc;
+}
+
+
+:root {
+  --azul-mar: #004e92;
+  --celeste-mar: #5dade2;
+  --arena: #f4d03f;
+  --blanco: #ffffff;
+}
+
+
+.banner {
+  background: linear-gradient(rgba(0, 78, 146, 0.5), rgba(0, 78, 146, 0.5)),
+url('bannerlargo.png') center/cover no-repeat;
+  color: var(--blanco);
+  text-align: center;
+  padding: 120px 20px;
+}
+.banner h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+.banner p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+.banner a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: var(--arena);
+  color: var(--azul-mar);
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.banner a:hover {
+  background: #d4b331;
+}
+
+
+
+.section {
+  padding: 50px 20px;
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+.section img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+
+.carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.carousel-images {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+.carousel-images img {
+  width: 100%;
+  flex-shrink: 0;
+}
+.carousel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  border: none;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+}
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.countdown-section {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: var(--celeste-mar);
+  color: var(--blanco);
+}
+.countdown {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+
+.suscripcion {
+  background: var(--blanco);
+  padding: 40px 20px;
+  text-align: center;
+}
+.suscripcion form {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.suscripcion input {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 250px;
+}
+.suscripcion button {
+  padding: 10px 20px;
+  background: var(--azul-mar);
+  border: none;
+  color: var(--blanco);
+  border-radius: 5px;
+  cursor: pointer;
+}
+.suscripcion button:hover {
+  background: #003463;
+}
+
+
+.faq {
+  padding: 40px 20px;
+  width: 100%;
+  margin: auto;
+  background-color:var(--celeste-mar);
+}
+.faq h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+}
+.faq-item {
+  border-bottom: 1px solid #ccc;
+  padding: 15px 0;
+  cursor: pointer;
+  color: white;
+  
+}
+.faq-item h3 {
+  font-size: 1.1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+.faq-item p {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.4s ease, opacity 0.4s ease;
+  opacity: 0;
+  padding: 0 10px;
+  margin-top: 0;
+}
+
+.faq-item.active p {
+  max-height: 200px; /* o más según contenido */
+  padding: 10px;
+  opacity: 1;
+  margin-top: 10px;
+}
+
+
+@media (max-width: 768px) {
+  .section {
+    grid-template-columns: 1fr;
+  }
+  .banner {
+  background: linear-gradient(rgba(0, 78, 146, 0.5), rgba(0, 78, 146, 0.5)),
+              url('bannercorto.png') center/cover no-repeat;
+  color: var(--blanco);
+  text-align: center;
+  padding: 120px 20px;
+}
+}
+
